@@ -3,7 +3,6 @@
 Each of these comes with Ideogram, in its files, in its page and in the pages made with it, under the licence of whoever made it.
 
 - **Zod**, which reads and checks a plan. Copyright (c) 2025 Colin McDonnell. MIT licence. https://github.com/colinhacks/zod
-- **Fluent Emoji**, the flat drawings most living objects are made from (`images/drawn/`). Copyright (c) Microsoft Corporation. MIT licence. https://github.com/microsoft/fluentui-emoji
 - **Microsoft Rocketbox**, the bodies and the movements of the people of the posters (`people/`), made lighter and printed in flat inks. Copyright (c) 2020 Microsoft. MIT licence. https://github.com/microsoft/Microsoft-Rocketbox
 - **Hash without Sine**, one line of `src/core/gpu.ts` (`chance`) from which the grain of the prints is made. Copyright (c) 2014 David Hoskins. MIT licence. https://www.shadertoy.com/view/4djSRW
 - **world-atlas**, the map of the world (`data/countries-110m.json`). Copyright 2013-2019 Michael Bostock. ISC licence. https://github.com/topojson/world-atlas. Its outlines are those of Natural Earth, in the public domain. https://www.naturalearthdata.com
