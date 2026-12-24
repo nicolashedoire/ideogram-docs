@@ -8,6 +8,7 @@ Each of these comes with Ideogram, in its files, in its page and in the pages ma
 - **Hash without Sine**, one line of `src/core/gpu.ts` (`chance`) from which the grain of the prints is made. Copyright (c) 2014 David Hoskins. MIT licence. https://www.shadertoy.com/view/4djSRW
 - **world-atlas**, the map of the world (`data/countries-110m.json`). Copyright 2013-2019 Michael Bostock. ISC licence. https://github.com/topojson/world-atlas. Its outlines are those of Natural Earth, in the public domain. https://www.naturalearthdata.com
 - **The typefaces** of the styles (`fonts/`): Barlow, DM Serif Display, Instrument Serif, Inter, JetBrains Mono, Montserrat and Space Grotesk. SIL Open Font License 1.1. Their authors and the whole licence are in `fonts/OFL.txt`.
+- **The places of the planets** (`src/core/space.ts`) follow the elements published by NASA/JPL, *Approximate Positions of the Planets*, https://ssd.jpl.nasa.gov/planets/approx_pos.html; their sizes and days, the *Planetary Fact Sheet* of NASA, https://nssdc.gsfc.nasa.gov/planetary/factsheet/. Both are in the public domain.
 - **The photograph of the Earth**, by the crew of Apollo 17, NASA, in the public domain. https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
 
 ## MIT licence
